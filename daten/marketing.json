@@ -1,25 +1,7 @@
 {
- "aktualisiert": "2026-11-30T15:41:38+00:00",
+ "aktualisiert": "2026-12-01T22:48:31+00:00",
  "hinweis": "Reichweiten sind Summen der Tageswerte. Follower gibt es erst ab dem Tag, an dem die Abholung startete.",
  "monate": [
-  {
-   "monat": "2025-10",
-   "gbp_suche": null,
-   "gbp_maps": null,
-   "gbp_web": null,
-   "gbp_anrufe": null,
-   "gbp_routen": null,
-   "gbp_bewertungen": null,
-   "gbp_sterne": null,
-   "ig_follower": null,
-   "ig_reichweite": null,
-   "ig_interaktionen": null,
-   "ig_beitraege": null,
-   "fb_follower": null,
-   "fb_reichweite": null,
-   "fb_interaktionen": null,
-   "fb_beitraege": null
-  },
   {
    "monat": "2025-11",
    "gbp_suche": null,
@@ -235,10 +217,28 @@
    "fb_reichweite": null,
    "fb_interaktionen": null,
    "fb_beitraege": null
+  },
+  {
+   "monat": "2026-11",
+   "gbp_suche": null,
+   "gbp_maps": null,
+   "gbp_web": null,
+   "gbp_anrufe": null,
+   "gbp_routen": null,
+   "gbp_bewertungen": null,
+   "gbp_sterne": null,
+   "ig_follower": null,
+   "ig_reichweite": null,
+   "ig_interaktionen": null,
+   "ig_beitraege": null,
+   "fb_follower": null,
+   "fb_reichweite": null,
+   "fb_interaktionen": null,
+   "fb_beitraege": null
   }
  ],
  "laufender_monat": {
-  "monat": "2026-11",
+  "monat": "2026-12",
   "gbp_suche": null,
   "gbp_maps": null,
   "gbp_web": null,
